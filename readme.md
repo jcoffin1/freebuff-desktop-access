@@ -107,5 +107,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File build-addon.ps1
 python -m unittest discover -s tests
 ```
 
-The build writes `outputs/freebuffDesktopAccess-2026.1.0.nvda-addon` and its
+The build writes `outputs/freebuff-desktop-access-2026.1.1.nvda-addon` and its
 SHA-256 file.

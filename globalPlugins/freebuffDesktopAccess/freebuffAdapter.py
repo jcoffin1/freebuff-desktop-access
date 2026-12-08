@@ -306,10 +306,8 @@ def findNewChatButton(document):
 	return findFirst(
 		document,
 		lambda obj: roleName(obj) == "BUTTON"
-		and (
-			NEW_CHAT_CLASS in classNames(obj).split()
-			or normalize(getattr(obj, "name", "")).casefold() in NEW_CHAT_LABELS
-		)
+		and NEW_CHAT_CLASS in classNames(obj).split()
+		and normalize(getattr(obj, "name", "")).casefold() in NEW_CHAT_LABELS
 		and not isInvisible(obj),
 		maxDepth=12, maxNodes=800,
 	)

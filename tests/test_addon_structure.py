@@ -34,7 +34,7 @@ class ManifestTests(unittest.TestCase):
 		):
 			self.assertTrue(values.get(name), name)
 		self.assertEqual(values["name"], "freebuffDesktopAccess")
-		self.assertEqual(values["version"], "2026.1.0")
+		self.assertEqual(values["version"], "2026.1.1")
 		self.assertEqual(values["lastTestedNVDAVersion"], "2026.3.2")
 
 	def testDocumentsExist(self):

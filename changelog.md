@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.1.1
+
+- Fixed New chat so it cannot activate the adjacent New project control.
+- Pausing announcements now also stops the repeating Working sound.
+- Coding activity no longer treats a Read more control as a file action.
+
 ## 2026.1.0
 
 First release of Freebuff Desktop Access for the Freebuff Windows app.

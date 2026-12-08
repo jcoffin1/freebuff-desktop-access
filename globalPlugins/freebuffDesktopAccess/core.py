@@ -9,7 +9,7 @@ import html
 import re
 
 ADDON_NAME = "Freebuff Desktop Access"
-ADDON_VERSION = "2026.1.0"
+ADDON_VERSION = "2026.1.1"
 
 # Freebuff interface wording. Freebuff renames controls between releases, so
 # when a command stops working after an app update, check this list first.
@@ -418,7 +418,7 @@ def blockKindFromLabel(value, classes=""):
 		return "thinking"
 	if any(word in tokens for word in ("diff", "file-change", "file-diff", "edited-file")):
 		return "file"
-	if text.startswith(("edited ", "created ", "updated ", "wrote ", "changed ", "deleted ", "read ")):
+	if text.startswith(("edited ", "created ", "updated ", "wrote ", "changed ", "deleted ")):
 		return "file"
 	if "search" in classText or text.startswith(("searched ", "searching ", "web search")):
 		return "search"

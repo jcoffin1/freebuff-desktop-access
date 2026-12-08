@@ -288,6 +288,8 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	def play(self, category, message="", ignoreSettings=False):
 		conf = _settings()
+		if self._paused and not ignoreSettings:
+			return
 		if not ignoreSettings:
 			if category in ("working", "thinking") and not conf["progressSounds"]:
 				return
